@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Runs & outputs
+runs/
+outputs/
+
+# Models/weights
+assets/models/*
+!assets/models/.gitkeep
+*.pt
+*.ckpt
+*.safetensors
+
+# Media (avoid committing binaries)
+assets/samples/*
+!assets/samples/.gitkeep
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp4
+*.mov
+*.avi
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,1 @@
+"""Core AniForge modules package."""

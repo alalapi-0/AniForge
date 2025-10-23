@@ -1,0 +1,11 @@
+[styles.RickAndMorty]
+line_weight = 1.4
+saturation = 1.2
+edge_smooth = 0.3
+prompt = "cel-shaded, thick outlines, flat shading, sci-fi palette"
+
+[styles.TomAndJerry]
+line_weight = 1.8
+saturation = 1.1
+edge_smooth = 0.2
+prompt = "classic cartoon, slapstick, vintage color palette"
